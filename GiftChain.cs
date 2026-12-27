@@ -3,7 +3,14 @@ static class GiftChain
     // Условие: README.md, пункт 3.
     public static List<string> Chain(Dictionary<string, string> draw, string start)
     {
-        // TODO: напишите решение здесь
-        return new List<string>();
+        List<string> chain = new List<string>();
+        string current = start;
+        do
+        {
+            chain.Add(current);
+            current = draw[current];
+        }
+        while (current != start);
+        return chain;
     }
 }
